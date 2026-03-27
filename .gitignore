@@ -1,0 +1,5 @@
+node_modules
+package-lock.*
+output.txt
+organizations-2000000.csv
+output-fs.txt
