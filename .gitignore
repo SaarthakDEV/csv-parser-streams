@@ -1,5 +1,11 @@
+server/node_modules
+server/package-lock.*
+server/output.txt
+server/organizations-2000000.csv
+server/output-fs.txt
+
+client/node_modules
+client/package-lock.json
+
 node_modules
-package-lock.*
-output.txt
-organizations-2000000.csv
-output-fs.txt
+package-lock.json

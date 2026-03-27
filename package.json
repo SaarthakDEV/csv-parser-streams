@@ -1,16 +1,8 @@
 {
-  "name": "js-streams",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "spin": "concurrently \"npm run start --prefix server\" \"npm run dev --prefix client\""
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "fast-csv": "^5.0.5"
+    "concurrently": "^9.2.1"
   }
 }
